@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling and selection color */
+html { scroll-behavior: smooth; }
+::selection { background: rgba(168, 85, 247, 0.35); }
+
+/* Typography tweaks */
+body { font-family: theme('fontFamily.inter'); color: white; background: black; }
